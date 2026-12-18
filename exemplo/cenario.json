@@ -1,0 +1,8 @@
+{
+  "agents": 60,
+  "radius_m": 6,
+  "speed_ms": 1.2,
+  "separation_w": 1.5,
+  "alignment_w": 1.0,
+  "cohesion_w": 0.8
+}
